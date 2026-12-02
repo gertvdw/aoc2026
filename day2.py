@@ -8,8 +8,7 @@ def _distance(field: str, cur: int, ch: str) -> tuple[int, int]:
 
 
 def solve(program: str) -> int:
-    pos = 0
-    dist = 0
+    pos = dist = 0
     for ch in program:
         trip, pos = _distance(FIELD, pos, ch)
         dist += trip
